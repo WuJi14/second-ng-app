@@ -1,0 +1,16 @@
+<div class="container mt-5 py-5">
+  <h3>HttpClient</h3>
+  <button (click)="load()" class="btn btn-primary">Load Users</button>
+
+  <div *ngIf="loading" else #ngdata class="d-flex align-items-center mt-3">
+    <div class="spinner-border text-primary me-2" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <span>Loading...</span>
+  </div>
+
+  <p *ngIf="error" style="color: crimson">{{ error }}</p>
+  <ul>
+    <li *ngFor="let u of users">{{ u.name }} ({{ u.email }})</li>
+  </ul>
+</div>

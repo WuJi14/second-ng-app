@@ -1,14 +1,20 @@
-<div class="container mt-5 py-5">
-  <form action="#">
-      <label for="uanme" class="form-label">User Name</label>
-      <input type="text" class="form-control" placeholder="Enter your username" id="">
-      <label for="pwd" class="form-label">Password</label>
-      <input type="password" class="form-control" placeholder="Enter your password">
-      <label for="confrim" class="form-label">Confrim Password</label>
-      <input type="password" class="form-control" placeholder="Repeat password">
-      <div class="d-grid mt-3">
-        <input type="submit" value="Register" name="" id="" class="btn btn-primary" d-block>
-      </div>
-  </form>
-
+<div class="container mt-1 py-5">
+    <form action="#" class="">
+        <div class="form-group">
+            <label for="uname" class="fw-bold">Username:</label>
+            <input type="text" class="form-control" id="uname" [placeholder]="placeholder1" name="uname" [(ngModel)]="user.username">
+        </div>
+        <div class="form-group">
+            <label for="pwd" class="fw-bold">Password:</label>
+            <input type="password" class="form-control" id="pwd" [placeholder]="placeholder2" name="pwd" [(ngModel)]="user.userpwd">
+        </div>
+        <div class="form-group">
+            <label for="confirmPwd" class="fw-bold">Confirm Password:</label>
+            <input type="password" class="form-control" id="confirmPwd" [placeholder]="placeholder3"
+                name="confirmPwd" [(ngModel)]="user.confirm_pwd">
+        </div>
+        <div class="d-grid mt-3">
+            <input type="submit" value="Register" class="btn btn-primary d-block" (click)="showInfo()">
+        </div>
+    </form>
 </div>
